@@ -1,0 +1,3 @@
+# Lokales Modell für Devin. Hermes verlangt mindestens 64.000 Token Kontext.
+FROM qwen3.5:9b
+PARAMETER num_ctx 64000

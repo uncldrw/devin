@@ -1,0 +1,13 @@
+# Dieses Repo ist öffentlich: keine Schlüssel, Gespräche oder Erinnerungen.
+.env
+.env.*
+*.key
+*.pem
+auth.json
+.hermes/
+memories/
+sessions/
+logs/
+state.db*
+.DS_Store
+node_modules/
