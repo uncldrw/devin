@@ -2,7 +2,7 @@
 # Startet den Chat mit Devin. Weitere Argumente gehen an "hermes chat".
 set -euo pipefail
 repo="$(cd "$(dirname "$0")/.." && pwd)"
-export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:/opt/homebrew/bin:$PATH"
 source "$repo/scripts/ollama.sh"
 ensure_ollama
 

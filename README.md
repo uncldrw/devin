@@ -6,16 +6,20 @@ mit einem lokalen Modell über [Ollama](https://ollama.com). Alles läuft auf de
 ## Einrichten
 
 ```bash
-brew install ollama
+brew install ollama portaudio
 curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash -s -- --non-interactive --skip-browser --skip-computer-use --no-gateway-service
 ./scripts/setup.sh
 ```
 
-## Chatten
+## Starten
 
-```bash
-./scripts/chat.sh
-```
+- **Sprechen:** `Devin starten.command` im Finder doppelklicken, oder `./scripts/talk.sh`
+- **Tippen:** `./scripts/chat.sh`
+
+Beim ersten Mal fragt macOS nach dem Mikrofon. Nach dem Signalton einfach sprechen,
+nach kurzer Stille antwortet Devin laut und hört dann wieder zu. „Stop“ beendet das
+Gespräch, Strg+B startet und stoppt die Aufnahme. Sprache wird lokal verarbeitet:
+Whisper (small) hört zu, Piper (Stimme „Thorsten“) spricht.
 
 ## Persönlichkeit ändern
 
